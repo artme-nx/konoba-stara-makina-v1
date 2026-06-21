@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Konoba Stara Makina · Prvić Luka · Dalmatinska konoba na otoku</title>
+<meta name="description" content="Konoba Stara Makina u Prvić Luci na otoku Prviću — hobotnica ispod peke, riba s gradela i pogled na luku. Rustična otočka konoba, dostava na brod, otvoreno svaki dan 15–23h." />
+<link rel="canonical" href="https://artme-nx.github.io/konoba-stara-makina-v1/" />
+<meta property="og:type" content="restaurant" />
+<meta property="og:title" content="Konoba Stara Makina · Prvić Luka" />
+<meta property="og:description" content="Hobotnica ispod peke i pogled na luku, na otoku bez automobila. Dalmatinska konoba u Prvić Luci." />
+<meta property="og:locale" content="hr_HR" />
+<meta property="og:url" content="https://artme-nx.github.io/konoba-stara-makina-v1/" />
+<meta name="theme-color" content="#1A1A1A" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Konoba Stara Makina",
+  "servesCuisine": ["Dalmatian", "Mediterranean", "Seafood"],
+  "image": "https://artme-nx.github.io/konoba-stara-makina-v1/",
+  "url": "https://artme-nx.github.io/konoba-stara-makina-v1/",
+  "telephone": "+385956543210",
+  "email": "ptzprvicluka@gmail.com",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ulica IX 73",
+    "addressLocality": "Prvić Luka",
+    "postalCode": "22233",
+    "addressCountry": "HR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "15:00",
+    "closes": "23:00"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "bestRating": "5",
+    "reviewCount": "180"
+  }
+}
+</script>
+
+<style>
+:root{
+  --bg-base:#F5F1E8;
+  --bg-dark:#1A1A1A;
+  --text:#2C2C2C;
+  --accent:#B5784A;
+  --sage:#6B7B5E;
+  --mid:#9C8C7C;
+  --line:rgba(255,255,255,0.14);
+  --line-dark:rgba(44,44,44,0.16);
+  --font-display:'Cormorant Garamond',Georgia,serif;
+  --font-body:'DM Sans',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font-body);
+  background:var(--bg-base);
+  color:var(--text);
+  font-size:17px;
+  line-height:1.7;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.08;letter-spacing:.01em}
+.serif-it{font-family:var(--font-display);font-style:italic}
+.wrap{width:min(1240px,90vw);margin-inline:auto}
+.eyebrow{
+  font-family:var(--font-body);
+  text-transform:uppercase;
+  font-size:11px;
+  letter-spacing:.22em;
+  font-weight:500;
+  color:var(--accent);
+}
+.reduced *{animation:none!important;transition:none!important}
+
+/* ---------- HEADER ---------- */
+header{
+  position:fixed;top:0;left:0;width:100%;z-index:200;
+  padding:22px 0;
+  transition:background .4s ease,padding .4s ease,box-shadow .4s ease;
+}
+header.solid{
+  background:rgba(26,26,26,.92);
+  backdrop-filter:blur(10px);
+  padding:14px 0;
+  box-shadow:0 1px 0 var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{
+  font-family:var(--font-display);
+  color:#fff;font-size:23px;font-weight:600;letter-spacing:.02em;line-height:1;
+}
+.logo small{display:block;font-family:var(--font-body);font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--mid);margin-top:4px;font-weight:400}
+.nav-links{display:flex;align-items:center;gap:34px;list-style:none}
+.nav-links a{
+  color:rgba(255,255,255,.82);
+  text-transform:uppercase;font-size:11px;letter-spacing:.15em;font-weight:500;
+  position:relative;padding:4px 0;transition:color .3s;
+}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--accent);transition:width .35s ease}
+.nav-links a:hover{color:#fff}
+.nav-links a:hover::after{width:100%}
+.nav-right{display:flex;align-items:center;gap:18px}
+.lang{display:flex;gap:8px;align-items:center;color:var(--mid);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
+.lang button{background:none;border:none;color:var(--mid);cursor:pointer;font:inherit;padding:2px 1px;transition:color .3s}
+.lang button.active{color:#fff}
+.lang span{opacity:.4}
+.btn-res{
+  display:inline-block;
+  background:var(--accent);color:#fff;
+  text-transform:uppercase;font-size:11px;letter-spacing:.15em;font-weight:500;
+  padding:12px 22px;border:none;cursor:pointer;
+  transition:background .3s,transform .3s;
+}
+.btn-res:hover{background:#9c6238;transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:6px;z-index:210}
+.burger span{display:block;width:26px;height:2px;background:#fff;transition:transform .35s,opacity .25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* mobile overlay */
+.mobile-menu{
+  position:fixed;inset:0;z-index:205;
+  background:var(--bg-dark);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:30px;
+  transform:translateY(-100%);transition:transform .55s cubic-bezier(.76,0,.24,1);
+}
+.mobile-menu.open{transform:translateY(0)}
+.mobile-menu a{color:#fff;font-family:var(--font-display);font-size:34px;font-weight:500}
+.mobile-menu .eyebrow{margin-top:14px}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;height:100svh;min-height:600px;width:100%;
+  overflow:hidden;display:flex;align-items:center;justify-content:center;
+  background:#111;
+}
+.hero-media{position:absolute;inset:0;z-index:0;
+  background:
+    radial-gradient(120% 90% at 70% 20%,rgba(181,120,74,.30),transparent 55%),
+    radial-gradient(140% 110% at 20% 100%,rgba(107,123,94,.25),transparent 60%),
+    linear-gradient(160deg,#1f1b16 0%,#14110d 60%,#0c0a08 100%);
+}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.hero-overlay{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(10,8,6,.55) 0%,rgba(10,8,6,.35) 40%,rgba(10,8,6,.72) 100%);
+}
+.hero-grain{position:absolute;inset:0;z-index:2;opacity:.5;pointer-events:none;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+}
+.hero-inner{position:relative;z-index:3;text-align:center;color:#fff;padding:0 24px;max-width:960px}
+.hero-inner .eyebrow{color:rgba(255,255,255,.7);margin-bottom:26px;display:block}
+.hero h1{
+  font-size:clamp(56px,8vw,96px);
+  font-weight:500;color:#fff;letter-spacing:.01em;
+}
+.hero .tag{
+  font-family:var(--font-display);font-style:italic;font-weight:400;
+  font-size:clamp(20px,3vw,30px);color:rgba(255,255,255,.9);
+  margin-top:24px;line-height:1.4;max-width:680px;margin-inline:auto;
+}
+.scroll-cue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);z-index:3;
+  color:rgba(255,255,255,.6);font-size:10px;letter-spacing:.25em;text-transform:uppercase;
+  display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-cue i{display:block;width:1px;height:42px;background:rgba(255,255,255,.4);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.3);transform-origin:top;opacity:.4}50%{transform:scaleY(1);opacity:1}}
+
+/* word reveal */
+.reveal-word{display:inline-block;overflow:hidden;vertical-align:top}
+.reveal-word>span{display:inline-block;will-change:transform}
+
+/* ---------- SECTIONS ---------- */
+section{position:relative}
+.pad{padding:120px 0}
+.fade{opacity:0;transform:translateY(26px)}
+.reduced .fade{opacity:1;transform:none}
+
+/* philosophy */
+.philo{background:var(--bg-base);text-align:center}
+.philo .wrap{max-width:760px}
+.philo .eyebrow{display:block;margin-bottom:30px}
+.philo p{
+  font-family:var(--font-display);font-size:clamp(24px,3.4vw,36px);
+  line-height:1.45;font-weight:400;color:var(--text);
+}
+.philo p em{color:var(--accent);font-style:italic}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:42px;color:var(--accent)}
+.ornament i{display:block;width:46px;height:1px;background:var(--accent);opacity:.5}
+.ornament svg{width:22px;height:22px}
+
+/* peka split (dark) */
+.peka{background:var(--bg-dark);color:#fff;overflow:hidden}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.split-text{padding:110px clamp(28px,6vw,90px);display:flex;flex-direction:column;justify-content:center}
+.split-text .eyebrow{margin-bottom:22px}
+.split-text h2{font-size:clamp(38px,5vw,62px);color:#fff;margin-bottom:26px}
+.split-text p{color:rgba(255,255,255,.72);margin-bottom:18px;font-size:16px}
+.split-text p strong{color:var(--accent);font-weight:500}
+.split-media{position:relative;min-height:520px;overflow:hidden;
+  background:
+    radial-gradient(90% 80% at 60% 30%,rgba(181,120,74,.35),transparent 60%),
+    linear-gradient(150deg,#2a231b,#15110c);
+}
+.split-media img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;top:-10%;will-change:transform}
+.split-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.45))}
+
+/* menu */
+.menu{background:var(--bg-base)}
+.menu .head{text-align:center;margin-bottom:64px}
+.menu .head h2{font-size:clamp(40px,5.5vw,68px);margin-top:14px}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.menu-cat{margin-bottom:14px}
+.menu-cat h3{font-size:23px;color:var(--accent);font-style:italic;font-weight:600;margin:38px 0 8px}
+.menu-cat:first-child h3{margin-top:0}
+.menu-item{
+  display:flex;align-items:baseline;gap:14px;
+  padding:15px 0;border-bottom:1px solid var(--line-dark);
+}
+.menu-item .name{font-family:var(--font-display);font-size:21px;font-weight:600;white-space:nowrap}
+.menu-item .dots{flex:1;border-bottom:1px dotted var(--mid);transform:translateY(-4px);opacity:.45}
+.menu-item .desc{font-size:14px;color:var(--mid);text-align:right;max-width:46%;line-height:1.5}
+.menu-note{text-align:center;margin-top:54px;font-family:var(--font-display);font-style:italic;font-size:20px;color:var(--mid)}
+
+/* island split (light) */
+.island{background:var(--bg-base);overflow:hidden}
+.island .split-text h2{color:var(--text)}
+.island .split-text p{color:var(--mid)}
+.island .split-text p strong{color:var(--sage)}
+.island .split-media{background:
+    radial-gradient(90% 80% at 40% 30%,rgba(107,123,94,.4),transparent 60%),
+    linear-gradient(150deg,#5b6b53,#2e3528);}
+.island .split{grid-template-columns:1fr 1fr}
+.island-facts{display:flex;gap:34px;margin-top:30px;flex-wrap:wrap}
+.island-facts div .n{font-family:var(--font-display);font-size:38px;color:var(--accent);line-height:1}
+.island-facts div .l{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--mid);margin-top:6px}
+
+/* gallery */
+.gallery{background:var(--bg-dark);color:#fff}
+.gallery .head{text-align:center;margin-bottom:56px}
+.gallery .head h2{font-size:clamp(40px,5.5vw,68px);color:#fff;margin-top:14px}
+.masonry{columns:3;column-gap:16px}
+.masonry .cell{
+  position:relative;break-inside:avoid;margin-bottom:16px;overflow:hidden;
+  filter:sepia(.25) contrast(1.05) saturate(.9);
+  transition:filter .6s ease;
+}
+.masonry .cell:hover{filter:sepia(0) contrast(1.05) saturate(1.05)}
+.masonry .cell .ph{width:100%;display:block}
+.masonry .cell img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.gph1{aspect-ratio:3/4;background:linear-gradient(150deg,#3a2e22,#1d1711)}
+.gph2{aspect-ratio:1/1;background:linear-gradient(150deg,#42352a,#241c14)}
+.gph3{aspect-ratio:4/5;background:linear-gradient(150deg,#2f3a2a,#171c13)}
+.gph4{aspect-ratio:3/4;background:linear-gradient(150deg,#4a3422,#241710)}
+.gph5{aspect-ratio:1/1;background:linear-gradient(150deg,#35291f,#1b140d)}
+.gph6{aspect-ratio:4/5;background:linear-gradient(150deg,#3b332a,#1c1812)}
+
+/* reservation */
+.res{background:var(--bg-base)}
+.res .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.res h2{font-size:clamp(40px,5vw,62px);margin-top:14px;margin-bottom:22px}
+.res .lead{color:var(--mid);margin-bottom:34px;max-width:420px}
+.res .contact-line{display:flex;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--line-dark)}
+.res .contact-line:last-of-type{border-bottom:1px solid var(--line-dark)}
+.res .contact-line .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--mid);width:78px;flex-shrink:0}
+.res .contact-line a,.res .contact-line span{font-family:var(--font-display);font-size:22px;font-weight:500;color:var(--text)}
+.res .contact-line a:hover{color:var(--accent)}
+.res .badge{display:inline-block;margin-top:30px;background:var(--bg-dark);color:#fff;padding:13px 22px;font-size:12px;letter-spacing:.08em}
+.res .badge b{color:var(--accent);font-weight:500}
+/* form */
+.res-form{background:#fff;padding:42px clamp(26px,4vw,46px);box-shadow:0 24px 60px -30px rgba(44,44,44,.4)}
+.res-form .eyebrow{display:block;margin-bottom:24px}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--mid);margin-bottom:7px}
+.field input,.field textarea,.field select{
+  width:100%;border:none;border-bottom:1px solid var(--line-dark);
+  background:transparent;font-family:var(--font-body);font-size:16px;color:var(--text);
+  padding:8px 0;transition:border-color .3s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--accent)}
+.field textarea{resize:vertical;min-height:64px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.res-form button{
+  width:100%;margin-top:10px;background:var(--accent);color:#fff;border:none;cursor:pointer;
+  padding:16px;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:500;
+  transition:background .3s;
+}
+.res-form button:hover{background:#9c6238}
+.res-form .small{font-size:12px;color:var(--mid);margin-top:14px;text-align:center}
+
+/* location */
+.loc{background:var(--bg-dark);color:#fff}
+.loc .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.loc h2{font-size:clamp(38px,5vw,60px);color:#fff;margin-top:14px;margin-bottom:24px}
+.loc p{color:rgba(255,255,255,.72);margin-bottom:14px;max-width:440px}
+.loc .addr{font-family:var(--font-display);font-size:24px;color:#fff;font-style:italic;margin-bottom:8px}
+.loc .map-btn{display:inline-flex;align-items:center;gap:10px;margin-top:24px;border:1px solid var(--line);
+  padding:14px 24px;text-transform:uppercase;font-size:11px;letter-spacing:.15em;font-weight:500;
+  color:#fff;transition:background .3s,border-color .3s}
+.loc .map-btn:hover{background:var(--accent);border-color:var(--accent)}
+.loc-map{position:relative;min-height:340px;overflow:hidden;border:1px solid var(--line);
+  background:
+    radial-gradient(70% 60% at 50% 40%,rgba(107,123,94,.3),transparent 60%),
+    linear-gradient(150deg,#23201a,#14120e);
+  display:flex;align-items:center;justify-content:center;text-align:center;
+}
+.loc-map .pin{color:var(--accent)}
+.loc-map .pin .label{display:block;font-family:var(--font-display);font-style:italic;font-size:20px;color:rgba(255,255,255,.85);margin-top:12px}
+
+/* footer */
+footer{background:#121110;color:rgba(255,255,255,.6);padding:70px 0 40px;font-size:14px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.foot-top .logo{margin-bottom:18px}
+.foot-top p{max-width:320px;line-height:1.7}
+.foot-col h4{font-family:var(--font-body);text-transform:uppercase;font-size:11px;letter-spacing:.18em;color:var(--mid);margin-bottom:16px;font-weight:500}
+.foot-col a,.foot-col span{display:block;color:rgba(255,255,255,.7);margin-bottom:8px}
+.foot-col a:hover{color:var(--accent)}
+.stars{color:var(--accent);letter-spacing:2px}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:26px;font-size:12px;color:var(--mid)}
+
+/* sticky mobile reserve bar */
+.mbar{
+  position:fixed;left:0;bottom:0;width:100%;z-index:190;display:none;
+  background:rgba(26,26,26,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);
+  padding:10px 14px;gap:10px;
+}
+.mbar a{flex:1;text-align:center;padding:13px;text-transform:uppercase;font-size:12px;letter-spacing:.12em;font-weight:500}
+.mbar .call{background:var(--accent);color:#fff}
+.mbar .resv{border:1px solid var(--line);color:#fff}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:900px){
+  .nav-links{display:none}
+  .nav-right .lang{display:none}
+  .burger{display:flex}
+  .split{grid-template-columns:1fr}
+  .split-media{min-height:340px;order:-1}
+  .island .split-media{order:0}
+  .menu-grid{grid-template-columns:1fr;gap:0 0}
+  .res .grid{grid-template-columns:1fr;gap:44px}
+  .loc .grid{grid-template-columns:1fr;gap:34px}
+  .masonry{columns:2}
+  .foot-top{grid-template-columns:1fr;gap:30px}
+  .mbar{display:flex}
+  body{padding-bottom:64px}
+}
+@media(max-width:560px){
+  .pad{padding:80px 0}
+  .menu-item .desc{display:none}
+  .masonry{columns:1}
+  .row2{grid-template-columns:1fr}
+  .btn-res{display:none}
+  .hero .tag{font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#" class="logo">Stara Makina<small>Konoba · Prvić Luka</small></a>
+    <ul class="nav-links">
+      <li><a href="#peka">Ispod peke</a></li>
+      <li><a href="#menu">Jelovnik</a></li>
+      <li><a href="#otok">Otok Prvić</a></li>
+      <li><a href="#lokacija">Lokacija</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang">
+        <button class="active" type="button">HR</button><span>/</span><button type="button">EN</button>
+      </div>
+      <a href="#rezervacije" class="btn-res">Rezerviraj</a>
+      <button class="burger" id="burger" aria-label="Izbornik"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="#peka">Ispod peke</a>
+  <a href="#menu">Jelovnik</a>
+  <a href="#otok">Otok Prvić</a>
+  <a href="#lokacija">Lokacija</a>
+  <a href="#rezervacije" class="btn-res" style="display:inline-block">Rezerviraj</a>
+  <div class="eyebrow">HR · EN · +385 95 654 3210</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=80" alt="Konoba uz luku u suton" onerror="this.style.display='none'">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Prvić Luka · Otok bez automobila · Dalmacija</span>
+    <h1 id="heroTitle">Stara Makina</h1>
+    <p class="tag">Luka spava, more diše, a stari stroj odavno šuti —<br>za stolom kraj mora ostaje samo večera i priča.</p>
+  </div>
+  <div class="scroll-cue"><i></i>Skrolaj</div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="philo pad">
+  <div class="wrap">
+    <span class="eyebrow fade">Naša konoba</span>
+    <p class="fade">Skrivena u kamenoj uličici tik uz lučicu, <em>Stara Makina</em> je mala otočka konoba u kojoj se kuha polako i s ljubavlju. Hobotnica ispod peke, riba s gradela, domaća tjestenina i čaša domaćeg vina — posluženo na terasi s pogledom na luku i bistro more, onako kako se na Prviću jelo oduvijek.</p>
+    <div class="ornament fade">
+      <i></i>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c2 3 2 6 0 9s-2 6 0 9M12 3c-2 3-2 6 0 9s2 6 0 9M5 8c3 1 5 2 7 4M19 8c-3 1-5 2-7 4"/></svg>
+      <i></i>
+    </div>
+  </div>
+</section>
+
+<!-- ISPOD PEKE (dark split) -->
+<section class="peka" id="peka">
+  <div class="split">
+    <div class="split-text">
+      <span class="eyebrow fade">Specijalitet kuće</span>
+      <h2 class="fade">Ispod peke</h2>
+      <p class="fade">Pod željeznom zvonastom pekom, zatrpanom žarom i pepelom, vrijeme staje. <strong>Hobotnica ispod peke</strong> krčka se satima s krumpirom, češnjakom, lukom, maslinovim uljem i začinima — mekana, mirisna, onakva kakvu ne možete požuriti.</p>
+      <p class="fade">Za one koji vole kopno, tu je i <strong>piletina ispod peke s povrćem</strong>. Peku naručite unaprijed, jer dobra peka ne trpi žurbu — kuha se za vas, taman za vaš dolazak.</p>
+      <p class="fade">A ako vam je draže s rešetke — <strong>hobotnica s gradela</strong> sa salatom i blitvom, jednostavno i dalmatinski.</p>
+    </div>
+    <div class="split-media">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80" alt="Hobotnica ispod peke" onerror="this.style.display='none'">
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu pad" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow fade">S mora i s brda</span>
+      <h2 class="fade">Jelovnik</h2>
+    </div>
+    <div class="menu-grid">
+      <div>
+        <div class="menu-cat fade"><h3>Ispod peke</h3></div>
+        <div class="menu-item fade"><span class="name">Hobotnica ispod peke</span><span class="dots"></span><span class="desc">krumpir, češnjak, luk, maslinovo ulje, začini</span></div>
+        <div class="menu-item fade"><span class="name">Piletina ispod peke</span><span class="dots"></span><span class="desc">s povrćem, naručiti unaprijed</span></div>
+
+        <div class="menu-cat fade"><h3>S gradela</h3></div>
+        <div class="menu-item fade"><span class="name">Hobotnica s gradela</span><span class="dots"></span><span class="desc">sa salatom i blitvom</span></div>
+        <div class="menu-item fade"><span class="name">Riba dana</span><span class="dots"></span><span class="desc">prema dnevnom ulovu</span></div>
+      </div>
+      <div>
+        <div class="menu-cat fade"><h3>Za početak i uz</h3></div>
+        <div class="menu-item fade"><span class="name">Salata od hobotnice</span><span class="dots"></span><span class="desc">maslinovo ulje, kapari, crveni luk</span></div>
+        <div class="menu-item fade"><span class="name">Dalmatinski pršut i domaći sir</span><span class="dots"></span><span class="desc">masline i kapari</span></div>
+        <div class="menu-item fade"><span class="name">Rižot</span><span class="dots"></span><span class="desc">crni ili od plodova mora</span></div>
+        <div class="menu-item fade"><span class="name">Domaća tjestenina · tagliatelle</span><span class="dots"></span><span class="desc">ručno rađena</span></div>
+
+        <div class="menu-cat fade"><h3>Iz konobe</h3></div>
+        <div class="menu-item fade"><span class="name">Domaće vino</span><span class="dots"></span><span class="desc">bijelo i crno, na čaše i bukare</span></div>
+      </div>
+    </div>
+    <p class="menu-note fade">Uz svaki stol stiže i ponešto na kuću — sve rađeno s ljubavlju.</p>
+  </div>
+</section>
+
+<!-- OTOK PRVIĆ (light split) -->
+<section class="island" id="otok">
+  <div class="split">
+    <div class="split-media">
+      <img loading="lazy" src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=1600&q=80" alt="Otok Prvić, luka i barke" onerror="this.style.display='none'">
+    </div>
+    <div class="split-text">
+      <span class="eyebrow fade">Šibenski arhipelag</span>
+      <h2 class="fade">Otok Prvić</h2>
+      <p class="fade">Prvić je <strong>otok bez automobila</strong> — do njega se stiže brodom, a po njemu se hoda. Bez motora, bez gužve: samo kamene uličice, lučica i more koje pljuska o rivu. Naša je terasa baš tu, s pogledom na luku i barke koje se njišu na vezu.</p>
+      <p class="fade">Stižete brodom u Prvić Luku? <strong>Dostava na brod</strong> je moguća — javite se i donosimo do veza. Otok se uživa polako, a večera u konobi dio je tog ritma.</p>
+      <div class="island-facts fade">
+        <div><div class="n">0</div><div class="l">automobila na otoku</div></div>
+        <div><div class="n">15–23h</div><div class="l">otvoreno svaki dan</div></div>
+        <div><div class="n">4.5★</div><div class="l">Google ocjena</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery pad">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow fade">Ambijent</span>
+      <h2 class="fade">Kamen, žar i more</h2>
+    </div>
+    <div class="masonry">
+      <div class="cell fade"><div class="ph gph1"></div><img loading="lazy" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=80" alt="Konoba terasa" onerror="this.style.display='none'"></div>
+      <div class="cell fade"><div class="ph gph2"></div><img loading="lazy" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1000&q=80" alt="Hobotnica s gradela" onerror="this.style.display='none'"></div>
+      <div class="cell fade"><div class="ph gph3"></div><img loading="lazy" src="https://images.unsplash.com/photo-1528823872057-9c018a7a7553?auto=format&fit=crop&w=1000&q=80" alt="Domaće vino" onerror="this.style.display='none'"></div>
+      <div class="cell fade"><div class="ph gph4"></div><img loading="lazy" src="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=1000&q=80" alt="Kamena uličica" onerror="this.style.display='none'"></div>
+      <div class="cell fade"><div class="ph gph5"></div><img loading="lazy" src="https://images.unsplash.com/photo-1559561853-08451507cbe7?auto=format&fit=crop&w=1000&q=80" alt="Riba i plodovi mora" onerror="this.style.display='none'"></div>
+      <div class="cell fade"><div class="ph gph6"></div><img loading="lazy" src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1000&q=80" alt="Luka u suton" onerror="this.style.display='none'"></div>
+    </div>
+  </div>
+</section>
+
+<!-- REZERVACIJE -->
+<section class="res pad" id="rezervacije">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow fade">Rezervacije</span>
+      <h2 class="fade">Rezervirajte stol</h2>
+      <p class="lead fade">Nemamo online rezervacije — najljepše je javiti se izravno. Nazovite ili pišite, recite nam koliko vas dolazi i kada, a za peku javite dan ranije.</p>
+      <div class="fade">
+        <div class="contact-line"><span class="lbl">Telefon</span><a href="tel:+385956543210">+385 95 654 3210</a></div>
+        <div class="contact-line"><span class="lbl">E-mail</span><a href="mailto:ptzprvicluka@gmail.com">ptzprvicluka@gmail.com</a></div>
+        <div class="contact-line"><span class="lbl">Radno vr.</span><span>Svaki dan · 15:00 – 23:00</span></div>
+      </div>
+      <div class="badge fade">Otvoreno svaki dan 15–23h · <b>dostava na brod</b></div>
+    </div>
+    <form class="res-form fade" onsubmit="event.preventDefault();this.querySelector('.small').textContent='Hvala! Za potvrdu vas molimo da nas i nazovete na +385 95 654 3210.';">
+      <span class="eyebrow">Upit za stol</span>
+      <div class="field"><label>Ime i prezime</label><input type="text" required placeholder="Vaše ime"></div>
+      <div class="row2">
+        <div class="field"><label>Datum</label><input type="date" required></div>
+        <div class="field"><label>Broj gostiju</label><input type="number" min="1" max="20" value="2" required></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label>Vrijeme</label><input type="time" value="20:00"></div>
+        <div class="field"><label>Telefon</label><input type="tel" placeholder="+385…"></div>
+      </div>
+      <div class="field"><label>Napomena (peka, dostava na brod…)</label><textarea placeholder="npr. hobotnica ispod peke za 4, dolazimo brodom"></textarea></div>
+      <button type="submit">Pošalji upit</button>
+      <div class="small">Upit nije obvezujuća rezervacija — potvrđujemo telefonom ili e-mailom.</div>
+    </form>
+  </div>
+</section>
+
+<!-- LOKACIJA -->
+<section class="loc pad" id="lokacija">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow fade">Kako do nas</span>
+      <h2 class="fade">Prvić Luka</h2>
+      <div class="addr fade">Ulica IX 73, 22233 Prvić Luka</div>
+      <p class="fade">Niz kamenu uličicu tik uz lučicu. Otok Prvić nema automobila — dolazi se brodom iz Šibenika ili Vodica (trajekt / brodica), a do konobe se stiže šetnjom od rive.</p>
+      <p class="fade">Stižete vlastitim plovilom? Vežite se u luci i javite — dostava na brod je moguća.</p>
+      <a class="map-btn fade" href="https://www.google.com/maps/search/?api=1&query=Konoba+Stara+Makina+Prvi%C4%87+Luka" target="_blank" rel="noopener">Otvori na Google kartama →</a>
+    </div>
+    <div class="loc-map fade">
+      <div class="pin">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <span class="label">Stara Makina · uz luku</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#top" class="logo">Stara Makina<small>Konoba · Prvić Luka</small></a>
+        <p>Rustična otočka konoba s umjetničkim štihom, skrivena u uličici uz luku. Riba, peka i domaće vino — uz pogled na more, na otoku bez automobila.</p>
+        <p class="stars" style="margin-top:14px">★★★★⯨ <span style="color:var(--mid);letter-spacing:0">Google 4.5 — među najbolje ocijenjenim konobama u Prvić Luci</span></p>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <a href="tel:+385956543210">+385 95 654 3210</a>
+        <a href="mailto:ptzprvicluka@gmail.com">ptzprvicluka@gmail.com</a>
+        <span>Ulica IX 73, 22233 Prvić Luka</span>
+        <a href="https://www.google.com/maps/search/?api=1&query=Konoba+Stara+Makina+Prvi%C4%87+Luka" target="_blank" rel="noopener">Google karte →</a>
+      </div>
+      <div class="foot-col">
+        <h4>Posjet</h4>
+        <span>Svaki dan · 15:00 – 23:00</span>
+        <span>Dostava na brod</span>
+        <span>Jezici: HR · EN</span>
+        <a href="#rezervacije">Rezerviraj stol →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Konoba Stara Makina · Prvić Luka, Dalmacija</span>
+      <span>Otok bez automobila · stigli ste brodom</span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE BAR -->
+<div class="mbar">
+  <a href="tel:+385956543210" class="call">Nazovi</a>
+  <a href="#rezervacije" class="resv">Rezerviraj</a>
+</div>
+
+<!-- LIBS -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){document.body.classList.add('reduced');}
+
+  /* ---- header solid on scroll ---- */
+  var header=document.getElementById('header');
+  function onScroll(){ if(window.scrollY>60) header.classList.add('solid'); else header.classList.remove('solid'); }
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+
+  /* ---- mobile menu ---- */
+  var burger=document.getElementById('burger'), menu=document.getElementById('mobileMenu');
+  function closeMenu(){burger.classList.remove('open');menu.classList.remove('open');document.body.style.overflow='';}
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.classList.toggle('open',open);
+    document.body.style.overflow=open?'hidden':'';
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+
+  /* ---- lang switch (visual) ---- */
+  document.querySelectorAll('.lang button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.lang button').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+    });
+  });
+
+  /* ---- GSAP / Lenis ---- */
+  if(typeof gsap==='undefined'){return;}
+  gsap.registerPlugin(ScrollTrigger);
+
+  var lenis=null;
+  if(!reduce && typeof Lenis!=='undefined'){
+    lenis=new Lenis({duration:1.2,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));},smoothWheel:true});
+    gsap.ticker.add(function(time){lenis.raf(time*1000);});
+    gsap.ticker.lagSmoothing(0);
+    lenis.on('scroll',ScrollTrigger.update);
+  }
+
+  /* ---- smooth anchors ---- */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href'); if(id.length<2)return;
+      var t=document.querySelector(id); if(!t)return;
+      e.preventDefault();
+      if(lenis){lenis.scrollTo(t,{offset:-70});}
+      else{t.scrollIntoView({behavior:reduce?'auto':'smooth'});}
+    });
+  });
+
+  /* ---- hero breathing + word reveal ---- */
+  var heroImg=document.querySelector('.hero-media img');
+  if(!reduce){
+    if(heroImg) gsap.fromTo(heroImg,{scale:1.04},{scale:1,duration:2.4,ease:'power2.out'});
+
+    var title=document.getElementById('heroTitle');
+    if(title){
+      var words=title.textContent.split(' ');
+      title.innerHTML=words.map(function(w){return '<span class="reveal-word"><span>'+w+'</span></span>';}).join(' ');
+      gsap.from(title.querySelectorAll('.reveal-word>span'),{yPercent:115,duration:1,stagger:.12,ease:'power3.out',delay:.25});
+    }
+    gsap.from('.hero .eyebrow',{opacity:0,y:14,duration:1,delay:.15});
+    gsap.from('.hero .tag',{opacity:0,y:18,duration:1.1,delay:.7});
+  }
+
+  /* ---- section fade reveals ---- */
+  if(!reduce){
+    gsap.utils.toArray('.fade').forEach(function(el){
+      gsap.to(el,{opacity:1,y:0,duration:.8,ease:'power2.out',
+        scrollTrigger:{trigger:el,start:'top 88%'}});
+    });
+
+    /* ---- parallax: peka image (one atmosphere image) ---- */
+    var pekaImg=document.querySelector('.peka .split-media img');
+    if(pekaImg){
+      gsap.fromTo(pekaImg,{yPercent:-6},{yPercent:6,ease:'none',
+        scrollTrigger:{trigger:'.peka',start:'top bottom',end:'bottom top',scrub:1}});
+    }
+    var islandImg=document.querySelector('.island .split-media img');
+    if(islandImg){
+      gsap.fromTo(islandImg,{yPercent:-5},{yPercent:5,ease:'none',
+        scrollTrigger:{trigger:'.island',start:'top bottom',end:'bottom top',scrub:1}});
+    }
+  }
+})();
+</script>
+</body>
+</html>
