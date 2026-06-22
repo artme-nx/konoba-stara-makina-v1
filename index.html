@@ -645,7 +645,7 @@ footer{background:#121110;color:rgba(255,255,255,.6);padding:70px 0 40px;font-si
 
   var lenis=null;
   if(!reduce && typeof Lenis!=='undefined'){
-    lenis=new Lenis({duration:1.2,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));},smoothWheel:true});
+    lenis=new Lenis({lerp:0.2, wheelMultiplier:1, smoothWheel:true, syncTouch:false});
     gsap.ticker.add(function(time){lenis.raf(time*1000);});
     gsap.ticker.lagSmoothing(0);
     lenis.on('scroll',ScrollTrigger.update);
